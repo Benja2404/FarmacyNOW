@@ -1,0 +1,5 @@
+- [ ] Import `google_maps_flutter` in `pharmacies_list_screen.dart`
+- [ ] Implement embedded `GoogleMap` widget in `HomeScreen`
+- [ ] Link map to `LocationBloc` state for real-time updates
+- [ ] Apply theme-consistent styling (Card, ClipRRect)
+- [ ] Verify visual integration and functionality
